@@ -1,0 +1,10 @@
+# Secretos y archivos locales: NUNCA se suben al repositorio
+certs/
+*.pem
+*.key
+.env
+datos.json
+datos.json.tmp
+__pycache__/
+.pytest_cache/
+*.exe
