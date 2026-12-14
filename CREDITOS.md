@@ -3,11 +3,11 @@
 ## Integrantes del equipo
 | Integrante | Responsabilidad |
 |---|---|
-| (nombre completo) | (por ejemplo: servidor Go y POO) |
-| (nombre completo) | (por ejemplo: servicio de autenticación FastAPI) |
-| (nombre completo) | (por ejemplo: cliente Go, pruebas y documentación) |
 
-> Complete esta tabla con los nombres y responsabilidades reales del equipo.
+| Diego Veloz | servidor Go y POO |
+| Alex Gaibor | servicio de autenticación FastAPI |
+| Flavio Granizo| cliente Go, pruebas y documentación |
+
 
 ## Software de terceros
 | Componente | Uso | Licencia |
